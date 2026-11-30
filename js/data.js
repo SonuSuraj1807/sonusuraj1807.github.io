@@ -28,7 +28,7 @@ window.portfolioData = {
             title: "Higher Secondary (12th)",
             year: "2021 – 2023",
             description: "At Nano Junior College, Hyderabad, Telangana – 500030.",
-            Percentage: "53.7"
+            grade: "Percentage: 53.7"
         },
         {
             title: "B.Tech – Data Science",
