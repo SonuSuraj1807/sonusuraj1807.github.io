@@ -27,13 +27,14 @@ window.portfolioData = {
         {
             title: "Higher Secondary (12th)",
             year: "2021 – 2023",
-            description: "At Nano Junior College, Hyderabad, Telangana – 500030."
+            description: "At Nano Junior College, Hyderabad, Telangana – 500030.",
+           Percentage: "53.7"
         },
         {
             title: "B.Tech – Data Science",
             year: "2023 – Present",
             description: "Pursuing undergraduate studies in Data Science at Vignana Bharathi Institute of Technology with a strong focus on analytics, machine learning, and real-world applications.",
-            grade: "Current CGPA: 7.8 / 10"
+            grade: "CGPA: 7.2 / 10"
         }
     ],
 
